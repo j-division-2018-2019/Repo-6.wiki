@@ -11,6 +11,9 @@
 Rope walking robot is a machine which walks or transverse in a particular fashion on a rope.Since most of the robot designs have a function on walking on ground, this particular robot has a provision to travel in space which puts it in a advantageous position. 
 
 ## EXISTING SOLUTIONS:
+### TYPE 1:ROBO-SLOTH:A ROPE CLIMBING ROBOT
+
+
   
 
 ## 
