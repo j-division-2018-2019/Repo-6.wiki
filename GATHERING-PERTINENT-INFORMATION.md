@@ -9,12 +9,36 @@
 Rope walking robot is a machine which walks or transverse in a particular fashion on a rope.Since most of the robot designs have a function on walking on ground, this particular robot has a provision to travel in space which puts it in a advantageous position. 
 
 ## EXISTING SOLUTIONS:
-### TYPE 1:ROBO-SLOTH:A ROPE CLIMBING ROBOT
+### TYPE 1: ROBO-SLOTH: A ROPE CLIMBING ROBOT
 
 ![fig 1](http://www.seattlerobotics.org/encoder/200210/prj5/sloth_picb.jpg)
 
 [ALL INFOMATION ABOUT THIS ROBOT](http://www.nacomm03.ammindia.org/Articles/Rob009.pdf)
   
+### TYPE 2: PISTON MECHANISM BASED ROPE CLIMBING ROBOT
+
+![fig 2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvchL4XnCx_NT33FD6BeHtCM0CgHPJkpoOV0rsxpfMZ0-nrbL1)
+
+**WORKING** 
+
+The conceptual design of the robot, which is based on a box-shaped compartment.The main
+parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made
+from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other
+components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of
+flipping while in motion.
+
+For more infrmation refer the given link:
+
+[ALL INFORMATION ABOUT THIS ROBOT](https://www.sciencedirect.com/science/article/pii/S1877705812026100)
+
+### TYPE 3: WHEEL MECHANISM BASED ROPE CLIMBING ROBOT
+
+![fig 3](http://roboticsclub.iitd.ac.in/img/projects/projects/rope_climber/1.jpg)
+
+[ALL INFORMATION ABOUT THIS ROBOT](https://www.youtube.com/watch?v=z61yruDM2vg)
+
+## DIY PROJECTS
+
 
 ## COMPONENTS REQUIRED
 
