@@ -1,3 +1,11 @@
+**DESIGNERS:** Kirti, Kishor, Nagaveni, Mrathunjay
+### 
+**CLIENTS:** Ms. Shushma
+### 
+**USERS:** Workers in a Supermarket
+### 
+
+
 Question|Answers|Category
 -|-|-
 1.What is the need?|A smart machine which walks on a rope and carries some payload.|Objective
