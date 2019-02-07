@@ -19,7 +19,7 @@ QUESTIONS|ANSWERS|CATEGORY
 7.What will be the weight of the items which are to be carried?|100 to 200 grams|Constraint
 8.What should be the length of the rope|It should be maximum 30-inch |Constraint
 9.Are there any financial constraints?| The machine should not cost more than Rs.4000 in making.|Constraint
-10.Are there any other features that you anticipate?|It should alert the person walking beneath it|Function
+10.Are there any other features that you anticipate?|It should return to the initial point which is store room.|Function
 11.What about the people walking below it?|It should alert them|Function 
 12.What kind of products will it carry?|Snack packets.|Function
 
@@ -28,8 +28,8 @@ QUESTIONS|ANSWERS|CATEGORY
 
 OBJECTIVES|Compact|efficiency|Safety with alarm system|Stability with payload|score 
 -|-|-|-|-|-
-Compact|****|1|0|0|1
-Efficiency|0|****|1|0|1
+Compact|****|0|0|0|0
+Efficiency|1|****|1|0|2
 Safety with alarm system|1|0|****|0|1
 Stability with payload|1|1|1|****|3
 
