@@ -30,7 +30,7 @@ Considering the weight of the robot along with the payload that it carries| The 
 Considering the survey taken for the convenience of the supermarket workers| The robot must return back after completing the task
 Taking other competitive products in the market and their money into the account| The price of the robot should not go beyond Rs.4000
 Considering the information about the stability of the robot on a rope| The payload should not be more than 200 grams
-Considering the thermal expansion created by the robot and the rope| The rope must accordingly be chosen for the task
+Considering the different properties and characteristics of the rope| The rope must accordingly be chosen for the task
 
 ## PAIR-WISE COMPARISON TEST:-
 
