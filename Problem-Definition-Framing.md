@@ -1,3 +1,5 @@
+**NEED STATEMENT:** There is a need of a smart machine which can move on rope and can carry some payload.
+###
 **DESIGNERS:** Kirti, Kishor, Nagaveni, Mrathunjay
 ### 
 **CLIENTS:** Ms. Shushma
