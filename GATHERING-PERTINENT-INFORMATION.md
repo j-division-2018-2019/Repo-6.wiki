@@ -12,6 +12,8 @@ Rope walking robot is a machine which walks or transverse in a particular fashio
 ### TYPE 1: ROBO-SLOTH: A ROPE CLIMBING ROBOT
 
 ![fig 1](http://www.seattlerobotics.org/encoder/200210/prj5/sloth_picb.jpg)
+ 
+       fig 1: ROBO-SLOTH: A ROPE CLIMBING ROBOT [1]
 
 **WORKING->**
 
@@ -35,6 +37,8 @@ For more infrmation refer the given link:
 ### TYPE 2: PISTON MECHANISM BASED ROPE CLIMBING ROBOT
 
 ![fig 2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvchL4XnCx_NT33FD6BeHtCM0CgHPJkpoOV0rsxpfMZ0-nrbL1)
+
+     fig 2: PISTON MECHANISM BASED ROPE CLIMBING ROBOT[2]
 
 **WORKING->** 
 
@@ -62,6 +66,8 @@ For more infrmation refer the given link:
 
 ![fig 3](http://roboticsclub.iitd.ac.in/img/projects/projects/rope_climber/1.jpg)
 
+     fig 3: WHEEL MECHANISM BASED ROPE CLIMBING ROBOT[3]
+
 **WORKING**
 
 The conceptual design of this robot is very easy to make and is very much affordable but is less stable than the other two mentioned above.It comprises of three wheels which tightly grip the rope and those wheels are fotted to a dc motor,so it is able to move across the rope. 
@@ -81,6 +87,8 @@ For more infrmation refer the given link:
 ### TYPE 4:ROPE TRANSVERSING ROBOT
 
 ![fig 4](https://i.ytimg.com/vi/oWBw3l1KlPI/hqdefault.jpg)
+
+     fig 4:ROPE TRANSVERSING ROBOT[4]
 
 **WORKING**
 Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING" robot.In mechanical part we have used "rack and pinion" mechanism for translation of the bot while "Lead screw" as gripping mechanism. We have used high torque DC Motor to serve our purpose. In electronic part we have used arduino ,motor drivers and current sensors,to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
@@ -116,3 +124,9 @@ IC 7505|![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg) |780
 Jumper Wire|![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg) |A jumper wire is a short piece of wire connecting two terminals on the thermostat base. ... Clip the RC/RH jumper wire on the Sensi thermostat if you have two separate wires (one running to RH and the other to RC) on your old thermostat that are coming from the wall. This indicates you have a two-transformer system.|[INTRO TO JUMPER WIRE](https://sensi.emerson.com/en-us/support/what-is-a-jumper-wire)
 Resistor Box|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSk8hwuiNjron4EKOEuPDAtFTz59BfgDMT8fMFDFCjHo_kzZ8B) |It contains various types of resistor and of different values|---
 LEDs|![](https://previews.123rf.com/images/scanrail/scanrail1305/scanrail130500034/19706682-set-of-color-3-mm-led-diodes-isolated-on-white-background.jpg) |A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.|[INTRO TO LED's](https://www.toppr.com/bytes/principles-of-led/)
+
+### References
+[1] 
+[2]
+[3]
+[4]
