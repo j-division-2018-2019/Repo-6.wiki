@@ -20,7 +20,7 @@ Rope walking robot is a machine which walks or transverse in a particular fashio
 
 COMPONENT|IMAGE|FUNCTION|LINK
 -|-|-|-|
-Arduino mega 2560| ![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg) |Arduino is an open source microcontroller which can be easily programmed, erased and reprogrammed at any instant of time.|
+Arduino mega 2560| ![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg) |Arduino is an open source microcontroller which can be easily programmed, erased and reprogrammed at any instant of time.|[INTRO TO ARDUINO MEGA 2560](https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html)
 IR Sensor|![](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg) |An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.|
 DC motors|![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg) |Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".|
 Two channel relay|![](https://www.jsumo.com/12v-2-channel-relay-board-1187-52-B.jpg) | A relay is an electrically operated device. It has a control system and (also called input circuit or input contactor) and controlled system (also called output circuit or output cont actor). It is frequently used in automatic control circuit.|
