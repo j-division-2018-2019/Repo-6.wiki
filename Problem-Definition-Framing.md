@@ -34,12 +34,12 @@ Considering the thermal expansion created by the robot n the rope| THe rope must
 
 ## PAIR-WISE COMPARISON TEST:-
 
-OBJECTIVES|Compact|efficiency|Safety with alarm system|Stability with payload|score 
+OBJECTIVES|Compact|Efficiency|Safety with alarm system|Stability with payload|Score 
 -|-|-|-|-|-
-Compact|****|0|0|0|0
-Efficiency|1|****|1|0|2
-Safety with alarm system|1|0|****|0|1
-Stability with payload|1|1|1|****|3
+**Compact**|****|0|0|0|0
+**Efficiency**|1|****|1|0|2
+**Safety with alarm system**|1|0|****|0|1
+**Stability with payload**|1|1|1|****|3
 
 ## OBJECTIVES:
 1. The machine must be stable when it is carrying payload
