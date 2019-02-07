@@ -11,7 +11,9 @@ Rope walking robot is a machine which walks or transverse in a particular fashio
 ## EXISTING SOLUTIONS:
 ### TYPE 1:ROBO-SLOTH:A ROPE CLIMBING ROBOT
 
+![fig 1](http://www.seattlerobotics.org/encoder/200210/prj5/sloth_picb.jpg)
 
+[ALL INFOMATION ABOUT THIS ROBOT](http://www.nacomm03.ammindia.org/Articles/Rob009.pdf)
   
 
 ## COMPONENTS REQUIRED
