@@ -13,7 +13,14 @@ Rope walking robot is a machine which walks or transverse in a particular fashio
 
 ![fig 1](http://www.seattlerobotics.org/encoder/200210/prj5/sloth_picb.jpg)
 
+**WORKING**
+
+The design of a rope climbing robot was an exercise in bio-mimicry, an attempt in copying the exact motion of a sloth bear while climbing. The advantages of bio-mimicry are well known, but the true justification is that since much of the proposed robotic behavior already has precise analogies in nature, it is reasonable to copy them for our applications. Biological systems, having evolved over millions of years, provide us proven and efficient solutions to problems of navigation, motion, sensing and searching. Such a design based on a biological organism, if perfected, would be much better than its conventional counterparts. The design which results from this exercise is quite robust, versatile and has many potential applications in industry.
+
+For more infrmation refer the given link:
+
 [ALL INFOMATION ABOUT THIS ROBOT](http://www.nacomm03.ammindia.org/Articles/Rob009.pdf)
+
   
 ### TYPE 2: PISTON MECHANISM BASED ROPE CLIMBING ROBOT
 
@@ -34,6 +41,12 @@ For more infrmation refer the given link:
 ### TYPE 3: WHEEL MECHANISM BASED ROPE CLIMBING ROBOT
 
 ![fig 3](http://roboticsclub.iitd.ac.in/img/projects/projects/rope_climber/1.jpg)
+
+**WORKING**
+
+The conceptual design of this robot is very easy to make and is very much affordable but is less stable than the other two mentioned above.It comprises of three wheels which tightly grip the rope and those wheels are fotted to a dc motor,so it is able to move across the rope.
+
+For more infrmation refer the given link:
 
 [ALL INFORMATION ABOUT THIS ROBOT](https://www.youtube.com/watch?v=z61yruDM2vg)
 
