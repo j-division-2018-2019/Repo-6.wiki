@@ -2,8 +2,6 @@
 
 ## NEED STATEMENT: 
    There is a need of a smart machine which can move on rope and can carry some payload.
-## SOURCES:
-   Internet,youtube,
 ## ROPE WALKING ROBOT:
    A rope walking robot is a smart device which can efficiently walk on rope without losing 
    it's stability and can carry some payload.
