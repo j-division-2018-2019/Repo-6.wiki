@@ -23,6 +23,14 @@ QUESTIONS|ANSWERS|CATEGORY
 11.What about the people walking below it?|It should alert them|Function 
 12.What kind of products will it carry?|Snack packets.|Function
 
+## LITERATURE SURVEY
+Observation and from Lit.Survey|Requirements
+-|-
+Considering the weight of the robot along with the payload that it carries| The weight of the machine should be between one and two kilograms(1-2 kg)
+Considering the survey taken for the convenience of the supermarket workers| The robot must return back after completing the task
+Taking other competitive products in the market and their money into the account| The price of the robot should not go beyond Rs.4000
+Considering the information about the stability of the robot on a rope| THe payload should not be more than 200 grams
+Considering the thermal expansion created by the robot n the rope| THe rope must accordingly be chosen for the task
 
 ## PAIR-WISE COMPARISON TEST:-
 
