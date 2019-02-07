@@ -35,7 +35,7 @@ Stability with payload|1|1|1|****|3
 
 ## OBJECTIVES:
 1. The machine must be stable when it is carrying payload
-2. The machine must be efficient which performs the required to and fro motion.
+2. The machine must be efficient which performs the required to and fro motion in a given amount of time.
 3. The machine must be affordable
 
 
