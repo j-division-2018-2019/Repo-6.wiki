@@ -8,7 +8,7 @@
 ### 
 
 
-Question|Answers|Category
+QUESTIONS|ANSWERS|CATEGORY
 -|-|-
 1.What is the need?|A smart machine which walks on a rope and carries some payload.|Objective
 2.Where will the machine be used?|In supermarkets to transport goods from storeroom to the rack.|Objective
@@ -24,39 +24,39 @@ Question|Answers|Category
 12.What kind of products will it carry?|Snack packets.|Function
 
 
-## Pairwise Cmparision Test:-
+## PAIR-WISE COMPARISON TEST:-
 
-OBJECTIVES|compact|efficiency|Safety with alarm system|Stability with payload|score 
+OBJECTIVES|Compact|efficiency|Safety with alarm system|Stability with payload|score 
 -|-|-|-|-|-
 Compact|****|1|0|0|1
 Efficiency|0|****|1|0|1
 Safety with alarm system|1|0|****|0|1
 Stability with payload|1|1|1|****|3
 
-## Objectives:
+## OBJECTIVES:
 1. The machine must be stable when it is carrying payload
 2. The machine must be efficient which performs the required to and fro motion.
 3. The machine must be affordable
 
 
-### Problem Definition Version 1.1:-
+### PROBLEM DEFINITION VERSION 1.1:-
 “Design a rope walking robot which is stable while carrying a payload, is efficient and performs the required number of to and fro motions and is affordable.”
 
-## Constraints:
+## CONSTRAINTS:
 1. The product to be carried should not weigh more than 200 grams.
 2. The cost of machine making should not exceed Rs.4000.
 3. The length of the rope should be 0.75 meter or 30 inches.
 
-### Problem Definition Version 1.2:-
+### PROBLEM DEFINITION VERSION 1.2:-
 “Design a rope walking robot which is stable while carrying a payload, is efficient and performs the required number of to and fro motions and is affordable. The products to be carried should weigh less than 200 grams, should walk on a rope which has a maximum length of 30 inches and should cost less than rs.4000 in making.”
 
-## Functions:
+## FUNCTIONS:
 1. The machine should carry the products
 2. The machine should walk on a rope from one point to other
 3. The machine should alert the person walking below it
 4. The machine should return back to the initial point
 
-### Problem Definition Version 1.3:-
+### PROBLEM DEFINITION VERSION 1.3:-
 “Design a rope walking robot which is stable while carrying a payload, is efficient and performs the required number of to and fro motions and is affordable. The products to be carried should weigh less than 200 grams, should walk on a rope which has a maximum length of 30 inches and should cost less than rs.4000 in making. The robot should walk on a rope carrying products and should return to the initial point. It should also alert the person who is walking below it.”
 
 
