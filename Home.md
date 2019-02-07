@@ -16,4 +16,20 @@ Rope walking robot is a machine which walks or transverse in a particular fashio
 
   
 
-## 
+## COMPONENTS REQUIRED
+
+COMPONENT|IMAGE|FUNCTION|LINK
+-|-|-|-|
+Arduino mega 2560|  |Arduino is an open source microcontroller which can be easily programmed, erased and reprogrammed at any instant of time.|
+IR Sensor| |An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.|
+DC motors| |Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".|
+Two channel relay| | A relay is an electrically operated device. It has a control system and (also called input circuit or input contactor) and controlled system (also called output circuit or output cont actor). It is frequently used in automatic control circuit.|
+Potentiometer 10k| |A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat|
+Bread Board| |A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|
+Toy servo SG90| |Servos are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM), through the control wire. There is a minimum pulse, a maximum pulse, and a repetition rate. A servo motor can usually only turn 90° in either direction for a total of 180° movement.|
+Stepper Motor| |Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.|
+Stepper Motor Driver| |A stepper drive is the driver circuit that controls how the stepper motor operates. Stepper drives work by sending current through various phases in pulses to the stepper motor.Engineers rarely use wave driving: it is inefficient and provides little torque, because only one phase of the motor engages at a time.|
+IC 7505| |7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.|
+Jumper Wire| |A jumper wire is a short piece of wire connecting two terminals on the thermostat base. ... Clip the RC/RH jumper wire on the Sensi thermostat if you have two separate wires (one running to RH and the other to RC) on your old thermostat that are coming from the wall. This indicates you have a two-transformer system.|
+Resistor Box| |It contains various types of resistor and of different values|
+LEDs| |A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.|
