@@ -106,6 +106,54 @@ For more infrmation refer the given link:
 
 ## DIY PROJECTS
 
+### TYPE->1
+![](https://camo.githubusercontent.com/e5444cca19c1ddc1e9c711d4c232f6fc99f0e6b8/68747470733a2f2f692e7974696d672e636f6d2f76692f7a67735553526f653971732f687164656661756c742e6a7067)
+
+     fig 5:DIY PROJECT 1[5]
+
+### About Robot:
+
+1. Rope climbing robot.
+2. Made from dc motor and gear mechanism.
+3. works on simple 1.5 volt AA battery.
+4. Gear mechanism from old dvd player.
+The robot is based on gear mechanism.it a made up off a dc motor and it works on simple 1.5 v battery and a gear.All the components are connected on a single plate and two pins which are band at 90 degree in opposite direction so that it can be hooked on the rope.On switching on the connection it starts moving.
+
+### Advantages
+1. Less time consuming in making of robot.
+2. Cheap.
+### Drawback
+1. It can't stops automatically after completing a particular distance.
+2. Robot is not stable.
+3. Can't carry any payload.
+
+For more infrmation refer the given link:
+
+[CLICK HERE](https://www.youtube.com/watch?v=zgsUSRoe9qs)
+
+### TYPE->2
+
+![](https://user-images.githubusercontent.com/47116151/52435449-e6fc4980-2b37-11e9-9619-37136fcb83e8.png)
+
+        fig 6:DIY PROJECT 1[6]
+
+### About Robot:
+
+It is a simple rope walking robot made using cardboard.It is controlled using stepper motor connected to remote through wired connection. It moves forward in a particular connection and moves backward on reversing the connection.
+
+### Advantages:
+1. Less time consuming.
+2. Cheap.
+
+### Drawbacks:
+1. Has less stability as it's arm get off from the ropes.
+2. Does not stops automatically.
+
+For more infrmation refer the given link:
+
+[CLICK HERE](https://www.youtube.com/watch?v=bp0vouT0OOw)
+
+
 
 ## COMPONENTS REQUIRED
 
@@ -130,3 +178,6 @@ LEDs|![](https://previews.123rf.com/images/scanrail/scanrail1305/scanrail1305000
 * [2]https://www.sciencedirect.com/science/article/pii/S1877705812026100
 * [3]https://www.youtube.com/watch?v=z61yruDM2vg
 * [4]https://www.youtube.com/watch?v=oWBw3l1KlPL&feature=youtu.be
+* [5]https://www.youtube.com/watch?v=zgsUSRoe9qs
+* [6]https://www.youtube.com/watch?v=bp0vouT0OOw
+
