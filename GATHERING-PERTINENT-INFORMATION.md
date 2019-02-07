@@ -13,9 +13,19 @@ Rope walking robot is a machine which walks or transverse in a particular fashio
 
 ![fig 1](http://www.seattlerobotics.org/encoder/200210/prj5/sloth_picb.jpg)
 
-**WORKING**
+**WORKING->**
 
 The design of a rope climbing robot was an exercise in bio-mimicry, an attempt in copying the exact motion of a sloth bear while climbing. The advantages of bio-mimicry are well known, but the true justification is that since much of the proposed robotic behavior already has precise analogies in nature, it is reasonable to copy them for our applications. Biological systems, having evolved over millions of years, provide us proven and efficient solutions to problems of navigation, motion, sensing and searching. Such a design based on a biological organism, if perfected, would be much better than its conventional counterparts. The design which results from this exercise is quite robust, versatile and has many potential applications in industry.
+
+**COMPONENTS->**
+1. Arduino Mega
+2. DC motors
+3. Stepper Motors and drivers
+4. Sensors
+5. 2 C relay
+6. Integrated Circuit
+7. Potentiometer 10K
+
 
 For more infrmation refer the given link:
 
@@ -26,13 +36,23 @@ For more infrmation refer the given link:
 
 ![fig 2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvchL4XnCx_NT33FD6BeHtCM0CgHPJkpoOV0rsxpfMZ0-nrbL1)
 
-**WORKING** 
+**WORKING->** 
 
 The conceptual design of the robot, which is based on a box-shaped compartment.The main
 parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made
 from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other
 components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of
 flipping while in motion.
+
+**COMPONENTS->**
+1. Micro controller PIC16F877A
+2. Sensors
+3. DC Motors
+4. Servo Motors
+5. Battery
+6. Switches, Wires, Screws
+7. Motor Clamps
+8. Thin metal rods
 
 For more infrmation refer the given link:
 
@@ -44,7 +64,15 @@ For more infrmation refer the given link:
 
 **WORKING**
 
-The conceptual design of this robot is very easy to make and is very much affordable but is less stable than the other two mentioned above.It comprises of three wheels which tightly grip the rope and those wheels are fotted to a dc motor,so it is able to move across the rope.
+The conceptual design of this robot is very easy to make and is very much affordable but is less stable than the other two mentioned above.It comprises of three wheels which tightly grip the rope and those wheels are fotted to a dc motor,so it is able to move across the rope. 
+
+**COMPONENTS->**
+1. Arduino Mega
+2. DC motors
+3. 3 wheels
+4. Sensors
+5. stepper motor
+6. 2 C relay
 
 For more infrmation refer the given link:
 
@@ -56,6 +84,13 @@ For more infrmation refer the given link:
 
 **WORKING**
 Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING" robot.In mechanical part we have used "rack and pinion" mechanism for translation of the bot while "Lead screw" as gripping mechanism. We have used high torque DC Motor to serve our purpose. In electronic part we have used arduino ,motor drivers and current sensors,to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
+
+**COMPONENTS->**
+1. Arduino Mega
+2. DC motor
+3. Stepper motor and drivers
+4. Sensors
+5. Tight rope of certain diameter
 
 For more infrmation refer the given link:
 
