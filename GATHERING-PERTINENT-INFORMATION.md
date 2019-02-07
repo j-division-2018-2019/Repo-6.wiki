@@ -126,7 +126,7 @@ Resistor Box|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSk8hwuiN
 LEDs|![](https://previews.123rf.com/images/scanrail/scanrail1305/scanrail130500034/19706682-set-of-color-3-mm-led-diodes-isolated-on-white-background.jpg) |A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.|[INTRO TO LED's](https://www.toppr.com/bytes/principles-of-led/)
 
 ### References
-[1] 
-[2]
-[3]
-[4]
+* [1]http://www.nacomm03.ammindia.org/Articles/Rob009.pdf
+* [2]https://www.sciencedirect.com/science/article/pii/S1877705812026100
+* [3]https://www.youtube.com/watch?v=z61yruDM2vg
+* [4]https://www.youtube.com/watch?v=oWBw3l1KlPL&feature=youtu.be
