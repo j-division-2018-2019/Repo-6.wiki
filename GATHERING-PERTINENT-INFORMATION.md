@@ -70,7 +70,7 @@ For more infrmation refer the given link:
 
 **WORKING**
 
-The conceptual design of this robot is very easy to make and is very much affordable but is less stable than the other two mentioned above.It comprises of three wheels which tightly grip the rope and those wheels are fotted to a dc motor,so it is able to move across the rope. 
+The conceptual design of this robot is very easy to make and is very much affordable but is less stable than the other two mentioned above.It comprises of three wheels which tightly grip the rope and those wheels are fitted to a dc motor,so it is able to move across the rope. 
 
 **COMPONENTS->**
 1. Arduino Mega
