@@ -41,6 +41,13 @@ OBJECTIVES|Compact|Efficiency|Safety with alarm system|Stability with payload|Sc
 **Safety with alarm system**|1|0|****|0|1
 **Stability with payload**|1|1|1|****|3
 
+## OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE
+
+1. **Stability with payload**
+2. **Efficiency**
+3. **Safety with alarm system**
+4. **Compact**
+
 ## OBJECTIVES:
 1. The machine must be stable when it is carrying payload
 2. The machine must be efficient which performs the required to and fro motion in a given amount of time.
