@@ -117,13 +117,14 @@ For more infrmation refer the given link:
 2. Made from dc motor and gear mechanism.
 3. works on simple 1.5 volt AA battery.
 4. Gear mechanism from old dvd player.
+
 The robot is based on gear mechanism.it a made up off a dc motor and it works on simple 1.5 v battery and a gear.All the components are connected on a single plate and two pins which are band at 90 degree in opposite direction so that it can be hooked on the rope.On switching on the connection it starts moving.
 
 ### Advantages
 1. Less time consuming in making of robot.
 2. Cheap.
 ### Drawback
-1. It can't stops automatically after completing a particular distance.
+1. It can't stop automatically after completing a particular distance.
 2. Robot is not stable.
 3. Can't carry any payload.
 
