@@ -14,7 +14,7 @@ QUESTIONS|ANSWERS|CATEGORY
 2.Where will the machine be used?|In supermarkets to transport goods from storeroom to the rack.|Objective
 3.Are there any dimensional constraints?|It should be compact, adaptable with the dimensions of the room and the rope length|Objective
 4.On what kind of rope should it move?|Since the machine has to carry some payload the rope should be considerably stronger.|Objective
-5.Are there any other objectives?|It should be efficient enough to transport items for the required number of times in a given time(Time Efficiency).|Objective
+5.Are there any other objectives?|It should be time efficient so that it transports items for the required number of times in a given time.|Objective
 6.Will it be manually operated?|It will be a semi-automatic machine which expects the user to do some work.|Objective
 7.What will be the weight of the items which are to be carried?|100 to 200 grams|Constraint
 8.What will be the thickness of the traversing rope?|Around 18-20mm diameter|Constraint
