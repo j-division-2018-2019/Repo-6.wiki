@@ -84,11 +84,11 @@ For more infrmation refer the given link:
 
 [ALL INFORMATION ABOUT THIS ROBOT](https://www.youtube.com/watch?v=z61yruDM2vg)
 
-### TYPE 4:ROPE TRANSVERSING ROBOT
+### TYPE 4:ROPE TRAVERSING ROBOT
 
 ![fig 4](https://i.ytimg.com/vi/oWBw3l1KlPI/hqdefault.jpg)
 
-     fig 4:ROPE TRANSVERSING ROBOT[4]
+     fig 4:ROPE TRAVERSING ROBOT[4]
 
 **WORKING**
 Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING" robot.In mechanical part we have used "rack and pinion" mechanism for translation of the bot while "Lead screw" as gripping mechanism. We have used high torque DC Motor to serve our purpose. In electronic part we have used arduino ,motor drivers and current sensors,to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
