@@ -32,6 +32,12 @@ Taking other competitive products in the market and their money into the account
 Considering the information about the stability of the robot on a rope| The payload should not be more than 200 grams
 Considering the different properties and characteristics of the rope| The rope must accordingly be chosen for the task
 
+## OBJECTIVES:
+1. The machine must be stable when it is carrying payload
+2. The machine must be efficient which performs the required to and fro motion in a given amount of time.
+3. The machine must be affordable
+
+
 ## PAIR-WISE COMPARISON TEST:-
 
 OBJECTIVES|Compact|Efficiency|Safety with alarm system|Stability with payload|Score 
@@ -47,11 +53,6 @@ OBJECTIVES|Compact|Efficiency|Safety with alarm system|Stability with payload|Sc
 2. **Efficiency**
 3. **Safety with alarm system**
 4. **Compact**
-
-## OBJECTIVES:
-1. The machine must be stable when it is carrying payload
-2. The machine must be efficient which performs the required to and fro motion in a given amount of time.
-3. The machine must be affordable
 
 
 ### PROBLEM DEFINITION VERSION 1.1:-
