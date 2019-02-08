@@ -35,7 +35,8 @@ Considering the different properties and characteristics of the rope| The rope m
 ## OBJECTIVES:
 1. The machine must be stable when it is carrying payload
 2. The machine must be efficient which performs the required to and fro motion in a given amount of time.
-3. The machine must be affordable
+3. The machine must be affordable.
+4. It should be compact.
 
 
 ## PAIR-WISE COMPARISON TEST:-
@@ -56,7 +57,7 @@ OBJECTIVES|Compact|Efficiency|Safety with alarm system|Stability with payload|Sc
 
 
 ### PROBLEM DEFINITION VERSION 1.1:-
-“Design a rope walking robot which is stable while carrying a payload, is efficient and performs the required number of to and fro motions and is affordable.”
+“Design a rope walking robot which is compact, stable while carrying a payload, is efficient and performs the required number of to and fro motions and is affordable.”
 
 ## CONSTRAINTS:
 1. The product to be carried should not weigh more than 200 grams.
