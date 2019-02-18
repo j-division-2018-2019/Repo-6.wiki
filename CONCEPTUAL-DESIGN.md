@@ -30,13 +30,7 @@ USER INTERACTION|SYSTEM BEHAVIOUR|
 
 ## MORPHOLOGICAL CHART:
 
-FUNCTION|MEANS OF ACHIEVING 1|MEANS OF ACHIEVING 2|MEANS OF ACHIEVING 3|MEANS OF ACHIEVING 4|
--|-|-|-|-|
-**POWERING  THE SYSTEM**|Direct electricity |Batteries |Photo voltaic cells | |
-**MOVEMENT OF LOCOMOTIVES**|Sliding |Piston Movement |Interlocked wheel movement |Monkey climbing(4 arms)|
-**STORAGE(CONTAINER)**|Bag |Box |Hook |Mechanical claws |
-**USER INPUT**|PC |App |Remote |Switch |
-**SENSING(ALERTING)**|Buzzer |LED |Display |Text notification |
+![IMG 3](https://user-images.githubusercontent.com/47117875/52963099-ee87e200-33c4-11e9-95a1-c3d535ac61ab.png)
 
 ## CONCEPTUAL DESIGN:
  
