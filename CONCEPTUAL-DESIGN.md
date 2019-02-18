@@ -1,1 +1,3 @@
-# PROBLEM DEFINITION
+## PROBLEM DEFINITION
+
+“Design a rope walking robot which is stable while carrying a payload, is time efficient and performs the required number of to and fro motions and is affordable. The payload to be carried should weigh less than 100 grams, should walk on a rope which has a diameter of 20 millimeters, should weigh less than 1.5 kilograms, should work for a span of 3 hours continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.4000 in making. The time given to complete the project is 2 months. The robot should walk on a rope carrying products and should return to the initial point. It should also alert the person who is walking below it.”
