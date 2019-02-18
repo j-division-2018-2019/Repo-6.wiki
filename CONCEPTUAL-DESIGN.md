@@ -18,14 +18,25 @@
 
 USER INTERACTION|SYSTEM BEHAVIOUR|
 -|-|
-**1.** Put the payload|**2.** Stores the payload|
--|**3.** Waits for an indication|
-**4.** Gives the signal to move|**5.** Walks on the rope|
--|**6.** Detects a person underneath|
--|**7.** Notifies the user if a person is detected underneath|
--|**8.** Reaches the other end|
-**9.** Take out the payload|**10.** Walks back to the initial position|
--|**11.** Waits for further indication|
+**1.** Turn on the system|**2.** Activates the system|
+**3.** Put the payload|**4.** Stores the payload|
+-|**5.** Waits for an indication|
+**6.** Gives the signal to move|**7.** Walks on the rope|
+-|**8.** Detects a person underneath|
+-|**9.** Notifies the user if a person is detected underneath|
+-|**10.** Reaches the other end|
+**11.** Take out the payload|**12.** Walks back to the initial position|
+-|**13.** Waits for further indication|
+
+## MORPHOLOGICAL CHART:
+
+FUNCTION|MEANS OF ACHIEVING 1|MEANS OF ACHIEVING 2|MEANS OF ACHIEVING 3|MEANS OF ACHIEVING 4|
+-|-|-|-|-|
+**POWERING  THE SYSTEM**|Direct electricity |Batteries |Photo voltaic cells | |
+**MOVEMENT OF LOCOMOTIVES**|Sliding |Piston Movement |Interlocked wheel movement |Monkey climbing(4 arms)|
+**STORAGE(CONTAINER)**|Bag |Box |Hook |Mechanical claws |
+**USER INPUT**|PC |App |Remote |Switch |
+**SENSING(ALERTING)**|Buzzer |LED |Display |Text notification |
  
 
 
