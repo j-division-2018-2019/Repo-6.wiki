@@ -41,12 +41,16 @@ USER INTERACTION|SYSTEM BEHAVIOUR|
 
 ## CONCEPTUAL DESIGN:
  
+### DESIGN IDEA 1:
 ![IMG 5](https://user-images.githubusercontent.com/47117875/52975462-a92adb00-33eb-11e9-9715-6d1a581c9d6e.jpg)
 
+### DESIGN IDEA 2:
 ![IMG 6](https://user-images.githubusercontent.com/47117875/52975472-b1831600-33eb-11e9-8b99-75d03e323982.jpg)
 
+### DESIGN IDEA 3:
 ![IMG 7](https://user-images.githubusercontent.com/47117875/52975478-b5af3380-33eb-11e9-971c-00f43b570afa.jpg)
 
+### DESIGN IDEA 4:
 ![IMG 8](https://user-images.githubusercontent.com/47117875/52975480-b942ba80-33eb-11e9-95ce-059d400c909e.jpg)
 
 
