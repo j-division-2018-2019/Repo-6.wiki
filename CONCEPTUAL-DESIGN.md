@@ -37,6 +37,8 @@ FUNCTION|MEANS OF ACHIEVING 1|MEANS OF ACHIEVING 2|MEANS OF ACHIEVING 3|MEANS OF
 **STORAGE(CONTAINER)**|Bag |Box |Hook |Mechanical claws |
 **USER INPUT**|PC |App |Remote |Switch |
 **SENSING(ALERTING)**|Buzzer |LED |Display |Text notification |
+
+## CONCEPTUAL DESIGN:
  
 
 
