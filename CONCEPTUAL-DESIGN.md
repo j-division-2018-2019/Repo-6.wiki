@@ -37,10 +37,12 @@ USER INTERACTION|SYSTEM BEHAVIOUR|
 
 ## MORPHOLOGICAL CHART:
 
-![IMG 3](https://user-images.githubusercontent.com/47117875/52963099-ee87e200-33c4-11e9-95a1-c3d535ac61ab.png)
+![IMG 4](https://user-images.githubusercontent.com/47117875/52963099-ee87e200-33c4-11e9-95a1-c3d535ac61ab.png)
 
 ## CONCEPTUAL DESIGN:
  
+![IMG 5](https://user-images.githubusercontent.com/47117875/52975462-a92adb00-33eb-11e9-9715-6d1a581c9d6e.jpg)
+
 
 
 
