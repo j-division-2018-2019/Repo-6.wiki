@@ -66,7 +66,7 @@ USER INTERACTION|SYSTEM BEHAVIOUR|
 4. The robot is controlled using a remote or a joystick.
 
 ### DESIGN IDEA 4:
-![IMG 8](https://user-images.githubusercontent.com/47117875/52975480-b942ba80-33eb-11e9-95ce-059d400c909e.jpg)
+![IMG 8](https://user-images.githubusercontent.com/47117875/52988372-fa0af580-3424-11e9-8c17-79986d36ec9b.jpg)
 
 1. Piston linked clamps are used to govern the movement.
 2. An electromagnetic container is used.
