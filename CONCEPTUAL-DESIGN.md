@@ -69,6 +69,8 @@ USER INTERACTION|SYSTEM BEHAVIOUR|
 ![IMG 8](https://user-images.githubusercontent.com/47117875/52975480-b942ba80-33eb-11e9-95ce-059d400c909e.jpg)
 
 1. Piston linked clamps are used to govern the movement.
-2. 
+2. An electromagnetic container is used.
+3. The robot will be controlled through a PC.
+4. The alerting is done through text via the computer.
 
 
