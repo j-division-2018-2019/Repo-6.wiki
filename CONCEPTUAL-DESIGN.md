@@ -44,13 +44,31 @@ USER INTERACTION|SYSTEM BEHAVIOUR|
 ### DESIGN IDEA 1:
 ![IMG 5](https://user-images.githubusercontent.com/47117875/52975462-a92adb00-33eb-11e9-9715-6d1a581c9d6e.jpg)
 
+1. Monkey Climbing movement
+2. Hook Carries the payload
+3. A buzzer is used to alert.
+4. An app is created to control the robot.
+
 ### DESIGN IDEA 2:
 ![IMG 6](https://user-images.githubusercontent.com/47117875/52975472-b1831600-33eb-11e9-8b99-75d03e323982.jpg)
+
+1. Rollers are used for movement.
+2. Mechanical Claws carry the payload.
+3. A buzzer and LED lights are used to alert.
+4. The robot will be controlled using computer/PC
 
 ### DESIGN IDEA 3:
 ![IMG 7](https://user-images.githubusercontent.com/47117875/52975478-b5af3380-33eb-11e9-971c-00f43b570afa.jpg)
 
+1. A box is a container.
+2. Piston linked clamps govern the movement of the robot.
+3. LED lights are used to alert.
+4. The robot is controlled using a remote or a joystick.
+
 ### DESIGN IDEA 4:
 ![IMG 8](https://user-images.githubusercontent.com/47117875/52975480-b942ba80-33eb-11e9-95ce-059d400c909e.jpg)
+
+1. Piston linked clamps are used to govern the movement.
+2. 
 
 
