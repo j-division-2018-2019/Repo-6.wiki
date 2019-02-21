@@ -45,7 +45,21 @@ Design idea no|Obective|Score Given|Justification
 # Selected Design:
 
 # Identified List of Subsystems:
+SL NO.|SUBSYSTEM NAME
+-|-
+1.|**STORAGE UNIT**|	
+2.|**INPUT UNIT**|	
+3.|**ALARM/NOTIFYING UNIT**|	
+4.|**TRANSPORTATION UNIT**|
+
 
 # System Interaction Details Table:
-
+**|MOVEMENT AND LINKAGE SYSTEM|USER INPUT SYSTEM
+-|-|-|
+ENERGY INTERACTION|**Yes**|**No**|
+DATA INTERACTION|**Yes**|**Yes**|
+MATERIAL INTERACTION|**No**|**No**|
+SPECIAL INTERACTION|**Yes**|**No**|		
+		
+				
 # Components Hierarchy:
