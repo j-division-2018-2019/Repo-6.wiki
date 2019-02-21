@@ -1,26 +1,28 @@
-# weight assigned to prioritized objective
+# Clustering of subsystems:
+
+# Weight assigned to prioritized objective:
 OBJECTIVES|WEIGHTAGE
 -|-
-Stability with payload|	
-Time Efficiency|	
-Safety with alarm system|	
-Compact|
+**Stability with payload**|	
+**Time Efficiency**|	
+**Safety with alarm system**|	
+**Compact**|
 
 
-# Pugh Chart
+# PUGH Chart:
 OBJECTIVE|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
 -|-|-|-|-|-|
-Stability with payload|					
-Time Efficiency|					
-Safety with alarm system|					
-Compact|					
-+Score|					
--Score|					
-Total|
+**Stability with payload**|					
+**Time Efficiency**|					
+**Safety with alarm system**|					
+**Compact**|					
+**+Score**|					
+**-Score**|					
+**Total**|
 
 
 					
-# Justification
+# Justification:
 Design idea no|Obective|Score Given|Justification
 -|-|-|-|
 1.|**stability with payload**|		
@@ -39,3 +41,11 @@ Design idea no|Obective|Score Given|Justification
 -|**Time Efficiency**|		
 -|**Safety with alarm**|		
 -|**Compact**|
+
+# Selected Design:
+
+# Identified List of Subsystems:
+
+# System Interaction Details Table:
+
+# Components Hierarchy:
