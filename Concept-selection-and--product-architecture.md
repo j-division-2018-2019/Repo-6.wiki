@@ -56,10 +56,10 @@ SL NO.|SUBSYSTEM NAME
 # System Interaction Details Table:
 **|MOVEMENT AND LINKAGE SYSTEM|USER INPUT SYSTEM
 -|-|-|
-ENERGY INTERACTION|**Yes**|**No**|
-DATA INTERACTION|**Yes**|**Yes**|
-MATERIAL INTERACTION|**No**|**No**|
-SPECIAL INTERACTION|**Yes**|**No**|		
+ENERGY INTERACTION|****|****|
+DATA INTERACTION|****|****|
+MATERIAL INTERACTION|****|****|
+SPECIAL INTERACTION|****|****|		
 		
 				
 # Components Hierarchy:
