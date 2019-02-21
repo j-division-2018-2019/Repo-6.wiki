@@ -23,20 +23,19 @@ Total|
 # Justification
 Design idea no|Obective|Score Given|Justification
 -|-|-|-|
-1.a|stability with payload|		
-.b|Time Efficiency|		
-.c|Safety with alarm|		
-.d|Compact|		
-2.a|stability with payload|		
-.b|Time Efficiency|		
-.c|Safety with alarm|		
-.d|Compact|		
-3.a|stability with payload|		
-.b|Time Efficiency|		
-.c|Safety with alarm|		
-.d|Compact|		
-4.a|stability with payload|		
- .b|Time Efficiency|		
-.c |Safety with alarm|		
-.d|Compact|		
-
+1.|**stability with payload**|		
+-|**Time Efficiency**|		
+-|**Safety with alarm**|		
+-|**Compact**|		
+2.|**stability with payload**|		
+-|**Time Efficiency**|		
+-|**Safety with alarm**|		
+-|**Compact**|		
+3.|**stability with payload**|		
+-|**Time Efficiency**|		
+-|**Safety with alarm**|		
+-|**Compact**|
+4.|**stability with payload**|		
+-|**Time Efficiency**|		
+-|**Safety with alarm**|		
+-|**Compact**|
