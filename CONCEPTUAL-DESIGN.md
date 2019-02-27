@@ -18,7 +18,7 @@
 
 ## FUNCTION TREE:
 
-![IMG 3](https://user-images.githubusercontent.com/43129439/52987390-e9588080-3420-11e9-8dd7-1fafc9bbb331.png)
+![IMG 3](https://user-images.githubusercontent.com/43129439/53484183-35eb2e00-3aa9-11e9-81fc-a58260977826.jpg)
 
 ## USER INTERACTION:
 
