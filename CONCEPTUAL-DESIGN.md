@@ -8,7 +8,7 @@
 
 ## GLASS BOX:
 
-![IMG 2](https://user-images.githubusercontent.com/43129439/52987381-dc3b9180-3420-11e9-9bf0-18fe813cbcf6.png)
+![IMG 2](https://user-images.githubusercontent.com/47117875/53476119-a5582200-3a97-11e9-995d-6140c18e7434.png)
 
 ## LIST OF FUNCTIONS:
 
