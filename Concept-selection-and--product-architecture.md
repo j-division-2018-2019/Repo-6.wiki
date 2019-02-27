@@ -45,6 +45,7 @@ Design idea no|Obective|Score Given|Justification
 
 
 # Selected Design:**Design idea 1**
+![img 2](https://user-images.githubusercontent.com/47117875/52975462-a92adb00-33eb-11e9-9715-6d1a581c9d6e.jpg)
 
 # Identified List of Subsystems:
 SL NO.|SUBSYSTEM NAME
