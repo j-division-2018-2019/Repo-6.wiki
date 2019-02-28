@@ -1,5 +1,5 @@
 # Clustering of subsystems:
-![img 1](https://user-images.githubusercontent.com/47117875/53485769-17873180-3aad-11e9-9f47-f74643e38952.png)
+![img 1](https://user-images.githubusercontent.com/47117875/53552922-79ee3980-3b62-11e9-91a5-c53d9e21a79b.png)
 
 # Weight assigned to prioritized objective:
 OBJECTIVES|WEIGHTAGE
