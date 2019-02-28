@@ -51,28 +51,28 @@ Design idea no|Obective|Score Given|Justification
 SL NO.|SUBSYSTEM NAME
 -|-
 1.|**INPUT/OUTPUT SYSTEM**|	
-2.|**TRANSPORTATION AND STORAGE SYSTEM**|	
+2.|**CHASSIS WITH STORAGE SYSTEM**|	
 
 
 # System Interaction Details Table:
 
-## INPUT/OUTPUT SYSTEM:
-**|TRANSPORTATION UNIT|
+## INPUT/OUTPUT UNIT:
+**|CHASSIS WITH STORAGE UNIT|
 |-|-|
 ENERGY INTERACTION|0|
 DATA INTERACTION|1|
 MATERIAL INTERACTION|0|
 SPECIAL INTERACTION|0|	
-Explanation: Data interaction is present between Transportation and Input/Output units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.
+Explanation: Data interaction is present between Chassis and Input/Output units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.
 
-## TRANSPORTATION AND STORAGE SYSTEM:
-**|INPUT/OUTPUT SYSTEM|
+## CHASSIS WITH STORAGE UNIT:
+**|INPUT/OUTPUT UNIT|
 |-|-|
 ENERGY INTERACTION|0
 DATA INTERACTION|1
 MATERIAL INTERACTION|0|
 SPECIAL INTERACTION|0|	
-Explanation:Data interaction is present between Input/Output and Transportation units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.
+Explanation: Data interaction is present between Input/Output and Chassis units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.
 
 
 				
@@ -81,6 +81,6 @@ Explanation:Data interaction is present between Input/Output and Transportation 
 SUBSYSTEMS|COMPONENTS|
 -|-|
 INPUT/OUTPUT SYSTEM|App/Remote/Joystick and Buzzers and LED lights for alerting		
-TRANSPORTATION AND STORAGE SYSTEM|CLamps linked to Gear Train and an Actuator to run it and hook with bag for storage.
+TRANSPORTATION AND STORAGE SYSTEM|CLamps linked to Gear Train and an Actuator to run it and hook with a bag for storage.
 
 
