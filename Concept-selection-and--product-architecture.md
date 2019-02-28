@@ -76,11 +76,6 @@ Explanation: Data interaction is present between Input/Output and Chassis units 
 
 
 				
-# Components Hierarchy:
 
-SUBSYSTEMS|COMPONENTS|
--|-|
-INPUT/OUTPUT SYSTEM|App/Remote/Joystick and Buzzers and LED lights for alerting		
-TRANSPORTATION AND STORAGE SYSTEM|Clamps linked to Gear Train and an Actuator to run it and hook with a bag for storage.
 
 
