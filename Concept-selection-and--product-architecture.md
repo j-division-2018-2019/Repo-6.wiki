@@ -50,47 +50,37 @@ Design idea no|Obective|Score Given|Justification
 # Identified List of Subsystems:
 SL NO.|SUBSYSTEM NAME
 -|-
-1.|**STORAGE SYSTEM**|	
-2.|**INPUT/OUTPUT SYSTEM**|	
-3.|**TRANSPORTATION SYSTEM**|	
+1.|**INPUT/OUTPUT SYSTEM**|	
+2.|**TRANSPORTATION AND STORAGE SYSTEM**|	
 
 
 # System Interaction Details Table:
 
-## Storage System:
-**|INPUT/OUTPUT SYSTEM|TRANSPORTATION UNIT|
-|-|-|-|
-ENERGY INTERACTION|0|0
-DATA INTERACTION|0|0
-MATERIAL INTERACTION|0|1
-SPECIAL INTERACTION|0|1	
-Explanation: Material interaction is there between storage and transportation units as the payload is received from the storage unit which is to be transported. Spatial interaction is also present with transportation unit which serves the above purpose.
+## INPUT/OUTPUT SYSTEM:
+**|TRANSPORTATION UNIT|
+|-|-|
+ENERGY INTERACTION|0|
+DATA INTERACTION|1|
+MATERIAL INTERACTION|0|
+SPECIAL INTERACTION|0|	
+Explanation: Data interaction is present between Transportation and Input/Output units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.
 
-## Input/Output System:
-**|STORAGE SYSTEM|TRANSPORTATION UNIT|
-|-|-|-|
-ENERGY INTERACTION|0|0
-DATA INTERACTION|0|1
-MATERIAL INTERACTION|0|0
-SPECIAL INTERACTION|0|0	
+## TRANSPORTATION AND STORAGE SYSTEM:
+**|INPUT/OUTPUT SYSTEM|
+|-|-|
+ENERGY INTERACTION|0
+DATA INTERACTION|1
+MATERIAL INTERACTION|0|
+SPECIAL INTERACTION|0|	
 Explanation:Data interaction is present between Input/Output and Transportation units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.
 
-## Transportation System:
-**|STORAGE SYSTEM|INPUT/OUTPUT SYSTEM|
-|-|-|-|
-ENERGY INTERACTION|0|0
-DATA INTERACTION|0|1
-MATERIAL INTERACTION|1|0
-SPECIAL INTERACTION|1|0	
-Explanation:Data interaction is present between Transportation and Input/Output units as the signal from the user is received by the transportation unit via Input/Output unit which initiates the moving mechanism.Material interaction is there between transportation and storage units as the transportation unit depends upon the storage unit to receive the payload which is to be transported. Spatial interaction is also present with storage unit which serves the above intention.
-		
+
 				
 # Components Hierarchy:
 
 SUBSYSTEMS|COMPONENTS|
 -|-|
-STORAGE SYSTEM|	Hook
 INPUT/OUTPUT SYSTEM|App/Remote/Joystick and Buzzers and LED lights for alerting		
-TRANSPORTATION SYSTEM|CLamps linked to Gear Train and an Actuator to run it.
+TRANSPORTATION AND STORAGE SYSTEM|CLamps linked to Gear Train and an Actuator to run it and hook with bag for storage.
 
 
