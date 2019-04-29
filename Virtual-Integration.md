@@ -17,3 +17,22 @@ SL. NO.|PART NAME|MATERIAL BY WHICH IT IS MADE OF|SPECIFICATIONS|QUANTITY|FABRIC
 4.|base|foam board|25cm x 20cm x 10mm|1|manual cutting|
 5.|stud|-|20cm|1|-|
 6.|L clamps|-|1 inch|4|-|
+7.|washers|-|-|30|-|
+8.|washers|-|3mm|20|-|
+9.|gears|-|8cm diameter|4|-|
+10.|gears|-|2cm diameter|2|-|
+11.|nuts and bolt|-|M3 x 25mm|10|-|
+12.|nuts and bolt|-|M5 x 20mm|10|-|
+13.|nuts and bolt|-|M6 x 60mm|10|-|
+14.|arduino mega 2560|-|-|1|-|
+15.|2 channel relay|-|-|2|-|
+16.|bluetooth module|-|-|1|-|
+17.|IR sensor|-|-|1|-|
+18.|LED|-|-|1|-|
+19.|DC motor|-|30 rpm|2|-|
+20.|resistor|-|-|1|-|
+21.|breadboard|-|-|1|-|
+22.|female to female|-|-|10|-|
+23.|male to male|-|-|10|-|
+24.|male to female|-|-|10|-|
+25.|jumper wires|-|-|10|-|
