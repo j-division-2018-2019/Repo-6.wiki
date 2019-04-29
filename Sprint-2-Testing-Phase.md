@@ -1,1 +1,1 @@
-.
+The clamp movements are in sync and all the other functions are working correctly. The infrared sensors are working properly and the LED light is working according to the program. The model or the robot is stable while the weight of the bot itself becomes an advantage and there is a little tilt which slightly obstructs the bot from moving.
