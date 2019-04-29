@@ -27,3 +27,15 @@ SL. NO.|PART NAME|MATERIAL BY WHICH IT IS MADE OF|SPECIFICATIONS|QUANTITY|FABRIC
 ### BILL OF MATERIAL OF THIS SUBSYSTEM
 SL. NO.|PART NAME|MATERIAL BY WHICH IT IS MADE OF|SPECIFICATIONS|QUANTITY|FABRICATION PROCESS IF REQUIRED|
 -|-|-|-|-|-|
+1.|arduino mega 2560|-|-|1|-|
+2.|2 channel relay|-|-|2|-|
+3.|bluetooth module|-|-|1|-|
+4.|IR sensor|-|-|1|-|
+5.|LED|-|-|1|-|
+6.|DC motor|-|30 rpm|2|-|
+7.|resistor|-|-|1|-|
+8.|breadboard|-|-|1|-|
+9.|female to female|-|-|10|-|
+10.|male to male|-|-|10|-|
+11.|male to female|-|-|10|-|
+12.|jumper wires|-|-|10|-|
