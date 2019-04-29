@@ -1,1 +1,1 @@
-.
+The DC motors used are of 60 rpm and are working properly. The gear train in turn rotated by the motors rotate the clamps which are functioning properly for enough time.
