@@ -8,9 +8,8 @@ a) SUPPORTING WALL
 b) CLAMP SUPPORTER
 ![](https://user-images.githubusercontent.com/43129439/56905582-1af36500-6abe-11e9-9ff6-e92e6f139aa8.JPG)
 
-c) CLAMPS
  
-d) COMPLETE CHASIS WITH STORAGE UNIT
+c) COMPLETE CHASIS WITH STORAGE UNIT
 
 
 ![](https://user-images.githubusercontent.com/43129439/56905581-1a5ace80-6abe-11e9-8026-b5c78f8c89dd.JPG)
