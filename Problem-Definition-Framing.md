@@ -16,7 +16,7 @@ QUESTIONS|ANSWERS|CATEGORY
 4.On what kind of rope should it move?|Since the machine has to carry some payload the rope should be considerably stronger.|Objective
 5.Are there any other objectives?|It should be time efficient so that it transports items for the required number of times in a given time.|Objective
 6.Will it be manually operated?|It will be a semi-automatic machine which expects the user to do some work.|Objective
-7.What will be the weight of the payload which are to be carried?|100 grams|Constraint
+7.What will be the weight of the payload which are to be carried?|10 grams|Constraint
 8.What will be the thickness of the traversing rope?|Around 18-20mm diameter|Constraint
 9.What must be the weight of the robot?|In the range of 1-1.5 kgs|Constraint
 10.For how many hours will it be used?|3 hours continuously|Constraint
@@ -67,7 +67,7 @@ OBJECTIVES|Compact|Time Efficiency|Safety with alarm system|Stability with paylo
 8. The time given to complete the project is 2 months.
 
 ### PROBLEM DEFINITION VERSION 1.2:-
-“Design a rope walking robot which is stable while carrying a payload, is time efficient and performs the required number of to and fro motions and is affordable. The payload to be carried should weigh less than 100 grams, should walk on a rope which has a diameter of 20 millimeters, should weigh less than 1.5 kilograms, should work for a span of 3 hours continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.4000 in making. The time given to complete the project is 2 months.”
+“Design a rope walking robot which is stable while carrying a payload, is time efficient and performs the required number of to and fro motions and is affordable. The payload to be carried should weigh less than 10 grams, should walk on a rope which has a diameter of 20 millimeters, should weigh less than 1.5 kilograms, should work for a span of 3 hours continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.4000 in making. The time given to complete the project is 2 months.”
 
 ## FUNCTIONS:
 1. The machine should carry the products
@@ -76,7 +76,7 @@ OBJECTIVES|Compact|Time Efficiency|Safety with alarm system|Stability with paylo
 4. The machine should return back to the initial point
 
 ### PROBLEM DEFINITION VERSION 1.3:-
-“Design a rope walking robot which is stable while carrying a payload, is time efficient and performs the required number of to and fro motions and is affordable. The payload to be carried should weigh less than 100 grams, should walk on a rope which has a diameter of 20 millimeters, should weigh less than 1.5 kilograms, should work for a span of 3 hours continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.4000 in making. The time given to complete the project is 2 months. The robot should walk on a rope carrying products and should return to the initial point. It should also alert the person who is walking below it.”
+“Design a rope walking robot which is stable while carrying a payload, is time efficient and performs the required number of to and fro motions and is affordable. The payload to be carried should weigh less than 10 grams, should walk on a rope which has a diameter of 20 millimeters, should weigh less than 1.5 kilograms, should work for a span of 3 hours continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.4000 in making. The time given to complete the project is 2 months. The robot should walk on a rope carrying products and should return to the initial point. It should also alert the person who is walking below it.”
 
 
 
